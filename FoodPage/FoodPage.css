@@ -1,0 +1,63 @@
+body {
+    background-color: #333;
+    font-family: "SN Pro", sans-serif;
+    color: #e0e0e0;
+}
+
+.food-page-container{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.food-page-image{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%; 
+    width: 100%;
+}
+
+.food-page-image img {
+        border-radius: 15px;
+}
+
+.food-page-navbar-list {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.page-page-navbar-list li {
+    flex: 0 1 auto;
+}
+
+.food-page-navbar-list a {
+    display: block;
+    padding: 0.75rem 1.5rem;
+    background-color: #f0f0f0;
+    color: #333;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.food-page-navbar-list a:hover {
+    background-color: #e0e0e0;
+}
+
+.food-page-navbar-list-item_selected a {
+    background-color: teal;
+    transition: none;
+}
+
+.food-page-navbar-list-item_selected a:hover {
+    background-color: teal;
+}
